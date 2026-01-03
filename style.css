@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+
+.bg-container {
+    background-color: #3e4c59;
+    height: 100%;
+    width: 100%;
+
+}
+
+.bg-container1 {
+    background-color: #323f4b;
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+}
+
+.bg-container2 {
+    background-color: #323f4b;
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+}
+
+.protfolio-heading {
+    color: #cced00;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 500;
+    margin-top: 30px;
+}
+
+.projects-heading {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+.image1 {
+    height: 30vh;
+    width: 100%;
+
+}
+
+.web-design-heading {
+    color: #9aa5b1;
+    font-family: "Roboto";
+    font-size: 22px;
+    margin-top: 15px;
+    margin-left: 25px;
+}
+
+.royal-grand-hotel-heading {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 36px;
+    font-weight: 500;
+    margin-left: 25px;
+}
+
+.royal-grand-hotel-para {
+    color: #9aa5b1;
+    font-family: "Roboto";
+    font-size: 28px;
+    margin-left: 25px;
+
+}
+
+.read-more-para {
+    color: #cced00;
+    font-family: "Roboto";
+    font-size: 18px;
+    margin-left: 25px;
+    font-weight: 600;
+}
